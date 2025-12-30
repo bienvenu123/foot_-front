@@ -1,0 +1,85 @@
+/* ============================================
+   MATCHES PAGE - USES DASHBOARD.CSS STYLES
+   ============================================ */
+
+/* Note: Most styles come from dashboard.css
+   Only match-specific overrides here */
+
+
+/* Match-specific table cell styles */
+.match-date-time {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.match-date {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.match-time {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.match-teams-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 300px;
+}
+
+.match-team {
+  flex: 1;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.match-team.home {
+  text-align: right;
+}
+
+.match-team.away {
+  text-align: left;
+}
+
+.match-vs {
+  color: var(--text-tertiary);
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+.match-competition {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.match-competition svg {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.match-venue {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.match-venue svg {
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.match-score {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--primary-green);
+}
+
+.match-score-pending {
+  color: var(--text-tertiary);
+  font-size: 1rem;
+}
